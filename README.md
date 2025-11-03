@@ -1,4 +1,4 @@
-# Netlfix-Content-Analysis
+# NetflixContentAnalysis
 📌 Project Overview
 
 This project analyzes the Netflix dataset to uncover insights about the content available on the platform. The analysis focuses on the distribution of movies and TV shows, production trends, and the relationship between attributes like genre, country, and release year. The ultimate goal is to provide recommendations for Netflix’s content strategy.
